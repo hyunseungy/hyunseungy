@@ -2,12 +2,13 @@
 
 <br>
 
-* **Intro.**　 **|**　Platform Service developer of [**CJ THE MARKET**(WEB/APP)](https://www.cjthemarket.com/pc/main)
+### **Intro.**　 
+*　Platform Service developer of [**CJ THE MARKET**(WEB/APP)](https://www.cjthemarket.com/pc/main)
 
 
 <br>
 
-***
+
 
 ### **Work.**
 * [**CJ CheilJedang**](https://www.cj.co.kr/kr/index)　**|**　Software Engineer (2024.01 ~)
